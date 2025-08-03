@@ -120,7 +120,7 @@ from textblob import TextBlob
 import praw  # For Reddit API
 from openai import OpenAI
 # OpenAI key for LLM
-openai.api_key = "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"  # Replace with your OpenAI API key
+#openai.api_key = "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"  # Replace with your OpenAI API key
 
 # Reddit API credentials (register an app on Reddit to get these)
 reddit = praw.Reddit(
@@ -217,8 +217,8 @@ Explain in simple terms why the stock might have moved.
 """
     try:
         
-
-        client = OpenAI(api_key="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")
+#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
+        client = OpenAI(api_key="")
 
         response = client.chat.completions.create(
             model="gpt-3.5-turbo",
